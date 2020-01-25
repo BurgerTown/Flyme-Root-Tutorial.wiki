@@ -3,7 +3,7 @@
 1. Download framework from [Flyme](https://www.flyme.cn/firmware.html)
 2. Rename to `update.zip`
 3. Place `update.zip` to root folder
-4. Shutdown your ph
+4. Shutdown your phone
 5. Press `volume up` and `power` button until vibration
 6. Realease `power` until the screen is on
 7. Tick `Update` on recovery
