@@ -9,7 +9,7 @@
 * [使用SuperSU接管](./使用SuperSU接管)
 * [平刷](./平刷)
 
-## Guide to Root your Flyme devices with A Framework.
+## Guide to Root your Flyme devices.
 
 * [Get Flyme Access](./Get-Flyme-Access)
 * [Get Root Access](./Get-Root-Aceess)
