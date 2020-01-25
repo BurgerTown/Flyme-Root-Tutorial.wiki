@@ -1,5 +1,3 @@
-# Get Root Access
-
 1. Settings
 2. Fingerprint，face & security
 3. Root permission
