@@ -1,6 +1,6 @@
 **获得 Root 权限后，Flyme 将难以保障你的手机安全，请谨慎操作。**
 
-**Flyme is hardly keep your phone safe after acquiring Root access, BE CRAREFUL.**
+**ATTENTION, Flyme is hard to keep your phone safe after acquiring Root access.**
 
 ## Flyme 设备获取 Root 权限教程。
 
