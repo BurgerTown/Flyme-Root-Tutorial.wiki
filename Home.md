@@ -10,6 +10,8 @@
 
 如果出现卡气球，可以尝试[平刷](./平刷)。
 
+关于魅族使用骁龙的机型解锁Bootloader，可以查看[sukanka/MEIZU16S_unlock_tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki)
+
 ## Guide to Root your Flyme devices.
 
 1. [Get Flyme Access](./Get-Flyme-Access)
