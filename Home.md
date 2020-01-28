@@ -4,14 +4,16 @@
 
 ## Flyme 设备获取 Root 权限教程。
 
-* [获取与激活授权](./获取与激活授权)
-* [获取Root权限](./获取Root权限)
-* [使用SuperSU接管](./使用SuperSU接管)
-* [平刷](./平刷)
+1. [获取与激活授权](./获取与激活授权)
+2. [获取Root权限](./获取Root权限)
+3. [使用SuperSU接管](./使用SuperSU接管)
+
+如果出现卡气球，可以尝试[平刷](./平刷)。
 
 ## Guide to Root your Flyme devices.
 
-* [Get Flyme Access](./Get-Flyme-Access)
-* [Get Root Access](./Get-Root-Aceess)
-* [SuperSU takes charge](./SuperSU-takes-charge)
-* [Flash-Framework](./Flash-Framework)
+1. [Get Flyme Access](./Get-Flyme-Access)
+2. [Get Root Access](./Get-Root-Aceess)
+3. [SuperSU takes charge](./SuperSU-takes-charge)
+
+If phone stucks in Flyme Logo during booting, try [Flash-Framework](./Flash-Framework).
